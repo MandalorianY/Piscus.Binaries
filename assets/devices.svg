@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="180" viewBox="0 0 880 180" role="img" aria-labelledby="title">
+  <title id="title">Piscus blue fish and icons for iPhone, iPad and Apple TV</title>
+  <rect x="1" y="1" width="878" height="178" rx="22" fill="#0e142b" stroke="#313e65" stroke-width="2"/>
+  <g transform="translate(145 -43) scale(.26)">
+    <path fill="#3521dc" d="M653 487 793 395c10-7 22 3 18 15l-27 102 27 101c4 13-9 22-19 15L653 533Z"/>
+    <path fill="#2346d6" d="M204 512c0-71 108-136 242-136 33-14 66-10 91 8 96 18 170 73 170 128 0 65-77 122-174 137-23 23-58 24-89 1-139-1-240-65-240-138Z"/>
+    <path fill="#4284ed" d="M204 512c0-71 108-136 242-136 33-14 66-10 91 8-7 103-73 205-204 245-78-22-129-67-129-117Z"/>
+    <circle cx="331" cy="493" r="23" fill="#f3f8ff"/>
+    <circle cx="336" cy="493" r="11" fill="#231c9e"/>
+  </g>
+  <path d="M398 48v84" stroke="#293657" stroke-width="2"/>
+  <g fill="none" stroke="#78aaff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="459" y="71" width="34" height="62" rx="7"/><path d="M473 77h6m-5 50h4"/>
+    <rect x="507" y="65" width="78" height="62" rx="7"/>
+    <rect x="600" y="52" width="118" height="68" rx="7"/><path d="M659 120v12m-18 0h36"/>
+  </g>
+  <g fill="#78aaff"><path d="M473 96v12l9-6z"/><path d="M542 89v15l11-8z"/><path d="M654 76v20l14-10z"/></g>
+</svg>
